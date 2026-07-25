@@ -1,0 +1,20 @@
+[
+  { "id": "acc-001", "accountNumber": "2031100231", "customerId": "cus-001", "branchId": "brc-001", "accountType": "Savings", "balance": 185400, "dateOpened": "2019-02-14", "status": "Active", "interestRate": 2.5 },
+  { "id": "acc-002", "accountNumber": "2031100232", "customerId": "cus-001", "branchId": "brc-001", "accountType": "Current", "balance": 620000, "dateOpened": "2020-06-01", "status": "Active", "interestRate": 0 },
+  { "id": "acc-003", "accountNumber": "2031100245", "customerId": "cus-002", "branchId": "brc-002", "accountType": "Savings", "balance": 94200, "dateOpened": "2019-05-30", "status": "Active", "interestRate": 2.5 },
+  { "id": "acc-004", "accountNumber": "2031100267", "customerId": "cus-003", "branchId": "brc-003", "accountType": "Current", "balance": 1250000, "dateOpened": "2019-08-19", "status": "Active", "interestRate": 0 },
+  { "id": "acc-005", "accountNumber": "2031100289", "customerId": "cus-004", "branchId": "brc-004", "accountType": "Savings", "balance": 42300, "dateOpened": "2020-01-11", "status": "Active", "interestRate": 2.5 },
+  { "id": "acc-006", "accountNumber": "2031100301", "customerId": "cus-005", "branchId": "brc-005", "accountType": "Savings", "balance": 3200, "dateOpened": "2020-03-05", "status": "Dormant", "interestRate": 2.5 },
+  { "id": "acc-007", "accountNumber": "2031100322", "customerId": "cus-006", "branchId": "brc-002", "accountType": "Target Savings", "balance": 76800, "dateOpened": "2020-06-22", "status": "Active", "interestRate": 3.5 },
+  { "id": "acc-008", "accountNumber": "2031100348", "customerId": "cus-007", "branchId": "brc-001", "accountType": "Savings", "balance": 158900, "dateOpened": "2020-09-14", "status": "Active", "interestRate": 2.5 },
+  { "id": "acc-009", "accountNumber": "2031100367", "customerId": "cus-008", "branchId": "brc-003", "accountType": "Savings", "balance": 33750, "dateOpened": "2021-01-08", "status": "Active", "interestRate": 2.5 },
+  { "id": "acc-010", "accountNumber": "2031100390", "customerId": "cus-009", "branchId": "brc-004", "accountType": "Current", "balance": 0, "dateOpened": "2021-04-19", "status": "Suspended", "interestRate": 0 },
+  { "id": "acc-011", "accountNumber": "2031100412", "customerId": "cus-010", "branchId": "brc-002", "accountType": "Savings", "balance": 267500, "dateOpened": "2021-07-27", "status": "Active", "interestRate": 2.5 },
+  { "id": "acc-012", "accountNumber": "2031100413", "customerId": "cus-010", "branchId": "brc-002", "accountType": "Fixed Deposit", "balance": 500000, "dateOpened": "2022-08-01", "status": "Active", "interestRate": 8 },
+  { "id": "acc-013", "accountNumber": "2031100435", "customerId": "cus-011", "branchId": "brc-005", "accountType": "Savings", "balance": 61200, "dateOpened": "2021-10-02", "status": "Active", "interestRate": 2.5 },
+  { "id": "acc-014", "accountNumber": "2031100458", "customerId": "cus-012", "branchId": "brc-001", "accountType": "Savings", "balance": 112000, "dateOpened": "2022-02-16", "status": "Active", "interestRate": 2.5 },
+  { "id": "acc-015", "accountNumber": "2031100479", "customerId": "cus-013", "branchId": "brc-003", "accountType": "Current", "balance": 385600, "dateOpened": "2022-05-30", "status": "Active", "interestRate": 0 },
+  { "id": "acc-016", "accountNumber": "2031100501", "customerId": "cus-014", "branchId": "brc-004", "accountType": "Target Savings", "balance": 54000, "dateOpened": "2022-09-09", "status": "Active", "interestRate": 3.5 },
+  { "id": "acc-017", "accountNumber": "2031100523", "customerId": "cus-015", "branchId": "brc-002", "accountType": "Savings", "balance": 18700, "dateOpened": "2023-01-23", "status": "Active", "interestRate": 2.5 },
+  { "id": "acc-018", "accountNumber": "2031100524", "customerId": "cus-002", "branchId": "brc-002", "accountType": "Fixed Deposit", "balance": 300000, "dateOpened": "2023-03-10", "status": "Active", "interestRate": 8 }
+]

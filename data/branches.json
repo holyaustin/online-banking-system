@@ -1,0 +1,47 @@
+[
+  {
+    "id": "brc-001",
+    "name": "Head Office, Afikpo",
+    "code": "HQ-AFK",
+    "address": "1 Bank Road, Afikpo, Ebonyi State",
+    "manager": "Mr. Emmanuel Okorie",
+    "phone": "08041110001",
+    "dateEstablished": "2010-03-15"
+  },
+  {
+    "id": "brc-002",
+    "name": "Unwana Campus Branch",
+    "code": "UNW-01",
+    "address": "Poly Unwana Campus Road, Unwana, Afikpo North",
+    "manager": "Mrs. Cordelia Nwite",
+    "phone": "08041110002",
+    "dateEstablished": "2012-09-01"
+  },
+  {
+    "id": "brc-003",
+    "name": "Afikpo Main Market Branch",
+    "code": "AFK-MKT",
+    "address": "Main Market Road, Afikpo, Ebonyi State",
+    "manager": "Mr. Linus Agbo",
+    "phone": "08041110003",
+    "dateEstablished": "2014-06-20"
+  },
+  {
+    "id": "brc-004",
+    "name": "Amasiri Branch",
+    "code": "AMS-01",
+    "address": "Amasiri Township, Afikpo North, Ebonyi State",
+    "manager": "Mrs. Ogechi Nweze",
+    "phone": "08041110004",
+    "dateEstablished": "2017-01-10"
+  },
+  {
+    "id": "brc-005",
+    "name": "Edda Branch",
+    "code": "EDA-01",
+    "address": "Ehugbo-Edda Road, Afikpo South, Ebonyi State",
+    "manager": "Mr. Friday Nwibo",
+    "phone": "08041110005",
+    "dateEstablished": "2019-11-05"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  { "id": "txn-001", "accountId": "acc-001", "type": "Deposit", "amount": 50000, "balanceAfter": 185400, "date": "2026-07-20", "narration": "Cash deposit at counter", "channel": "Cashier", "reference": "TRX-88010231" },
+  { "id": "txn-002", "accountId": "acc-002", "type": "Withdrawal", "amount": 120000, "balanceAfter": 620000, "date": "2026-07-19", "narration": "Payment to supplier", "channel": "Online", "reference": "TRX-88010232" },
+  { "id": "txn-003", "accountId": "acc-003", "type": "Deposit", "amount": 15000, "balanceAfter": 94200, "date": "2026-07-18", "narration": "Salary credit", "channel": "Online", "reference": "TRX-88010233" },
+  { "id": "txn-004", "accountId": "acc-004", "type": "Deposit", "amount": 300000, "balanceAfter": 1250000, "date": "2026-07-17", "narration": "Business sales deposit", "channel": "Cashier", "reference": "TRX-88010234" },
+  { "id": "txn-005", "accountId": "acc-005", "type": "Withdrawal", "amount": 8000, "balanceAfter": 42300, "date": "2026-07-16", "narration": "Farm input purchase", "channel": "Mobile", "reference": "TRX-88010235" },
+  { "id": "txn-006", "accountId": "acc-007", "type": "Deposit", "amount": 10000, "balanceAfter": 76800, "date": "2026-07-15", "narration": "Target savings contribution", "channel": "Mobile", "reference": "TRX-88010236" },
+  { "id": "txn-007", "accountId": "acc-008", "type": "Withdrawal", "amount": 20000, "balanceAfter": 158900, "date": "2026-07-14", "narration": "Tool purchase", "channel": "Cashier", "reference": "TRX-88010237" },
+  { "id": "txn-008", "accountId": "acc-009", "type": "Deposit", "amount": 5000, "balanceAfter": 33750, "date": "2026-07-13", "narration": "Fabric sale proceeds", "channel": "Online", "reference": "TRX-88010238" },
+  { "id": "txn-009", "accountId": "acc-011", "type": "Deposit", "amount": 45000, "balanceAfter": 267500, "date": "2026-07-12", "narration": "Monthly salary credit", "channel": "Online", "reference": "TRX-88010239" },
+  { "id": "txn-010", "accountId": "acc-013", "type": "Withdrawal", "amount": 12000, "balanceAfter": 61200, "date": "2026-07-11", "narration": "Spare parts purchase", "channel": "Cashier", "reference": "TRX-88010240" },
+  { "id": "txn-011", "accountId": "acc-014", "type": "Deposit", "amount": 25000, "balanceAfter": 112000, "date": "2026-07-10", "narration": "School fees savings", "channel": "Mobile", "reference": "TRX-88010241" },
+  { "id": "txn-012", "accountId": "acc-015", "type": "Withdrawal", "amount": 60000, "balanceAfter": 385600, "date": "2026-07-09", "narration": "Stock replenishment", "channel": "Online", "reference": "TRX-88010242" },
+  { "id": "txn-013", "accountId": "acc-016", "type": "Deposit", "amount": 18000, "balanceAfter": 54000, "date": "2026-07-08", "narration": "Catering job proceeds", "channel": "Cashier", "reference": "TRX-88010243" },
+  { "id": "txn-014", "accountId": "acc-017", "type": "Deposit", "amount": 5000, "balanceAfter": 18700, "date": "2026-07-07", "narration": "Pocket money deposit", "channel": "Mobile", "reference": "TRX-88010244" },
+  { "id": "txn-015", "accountId": "acc-001", "type": "Withdrawal", "amount": 10000, "balanceAfter": 135400, "date": "2026-07-06", "narration": "Household expenses", "channel": "ATM", "reference": "TRX-88010245" }
+]
